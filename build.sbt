@@ -5,7 +5,7 @@ scalaVersion := "3.10.0"
 libraryDependencies ++= {
   val tapirVersion = "1.14.1"
   val oxVersion = "1.1.2"
-  val jsoniterVersion = "2.44.0"
+  val jsoniterVersion = "2.45.0"
   Seq(
     "com.softwaremill.sttp.tapir" %% "tapir-core" % tapirVersion,
     "com.softwaremill.sttp.tapir" %% "tapir-jdkhttp-server" % tapirVersion,
